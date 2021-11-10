@@ -1,4 +1,4 @@
-<h1 align="center"> Informe Trabajo Práctico №3:  <h1/>
+<h1 align="center">Trabajo Práctico №3:  <h1/>
 
 
 <h2 align="center"> Sockets  <h2/>
